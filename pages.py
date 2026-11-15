@@ -13,7 +13,7 @@ JA_INDEX = """  <p class="lead">ピーッと裏返った。かすれた。違う
   <section><h2>テストの曲を自分で入れられる</h2>
   <p>ドレミを並べるだけで、授業で習っている曲を練習に足せます。</p></section>
   <section><h2>音は外に出しません</h2>
-  <p>吹いた音はこの iPhone の中で聞き分けるだけで、録音も送信もしません。アカウントも広告もありません。</p></section>
+  <p>吹いた音はこの iPhone の中で聞き分けるだけです。録音は残さず、どこにも送りません。アカウントも広告もありません。</p></section>
   <section class="price"><h2>料金</h2>
   <p>シ・ラ・ソと練習曲2曲は無料。全部の音と曲、テスト本番の回数制限なし、きょうだいの切り替えは、1回の購入（1,200円）でずっと使えます。サブスクではありません。</p>
   <p>iPhone 専用（iOS 18 以上）。</p></section>
@@ -140,7 +140,7 @@ EN_TERMS = f"""  <section><h2>Terms of Use</h2>
 PAGES = [
     ("ja", "index.html", "たてぶえチェック｜リコーダーのテスト練習", "吹いたリコーダーの音から、どの穴がすき間か・息が強すぎたかまで言い当てる iPhone アプリ。学校で習う順に1音ずつ合格し、テスト本番の練習で直す所を3つ返します。", JA_INDEX),
     ("ja", "support.html", "たてぶえチェック｜サポート", "たてぶえチェックのよくある質問とお問い合わせ先。", JA_SUPPORT),
-    ("ja", "privacy.html", "たてぶえチェック｜プライバシーポリシー", "たてぶえチェックは個人情報を集めません。マイクの音は iPhone の中で聞き分けるだけで、録音も送信もしません。", JA_PRIVACY),
+    ("ja", "privacy.html", "たてぶえチェック｜プライバシーポリシー", "たてぶえチェックは個人情報を集めません。マイクの音は iPhone の中で聞き分けるだけで、録音は残さず、どこにも送りません。", JA_PRIVACY),
     ("ja", "terms.html", "たてぶえチェック｜利用規約", "たてぶえチェックの利用規約。", JA_TERMS),
     ("en", "index.html", "Tatebue | Recorder Test Prep", "Tatebue listens to your recorder and tells you which hole is leaking or whether you blew too hard. Pass notes one by one and do a full test run.", EN_INDEX),
     ("en", "support.html", "Tatebue | Support", "FAQ and contact for Tatebue.", EN_SUPPORT),
