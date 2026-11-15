@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://taro1025.github.io/tatebue-check-site/sitemap.xml
+Sitemap: https://tatebuecheck.process-craft-ai.com/sitemap.xml

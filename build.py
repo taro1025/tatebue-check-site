@@ -4,7 +4,7 @@ import json
 import os
 from PIL import Image
 
-BASE = "https://taro1025.github.io/tatebue-check-site"
+BASE = "https://tatebuecheck.process-craft-ai.com"
 MAIL = "rintaro.sakino@process-craft-ai.com"
 ICON = os.path.expanduser("~/tatebue-check/art/icon-1024.png")
 UPDATED = {"ja": "2026年11月16日", "en": "November 16, 2026"}
