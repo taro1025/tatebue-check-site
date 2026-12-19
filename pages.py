@@ -2,8 +2,10 @@
 """ページの中身。(言語, ファイル, title, description, 本文)。"""
 MAIL = "rintaro.sakino@process-craft-ai.com"
 EULA = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+APP_STORE = "https://apps.apple.com/jp/app/id6842748142"
 
-JA_INDEX = """  <p class="lead">ピーッと裏返った。かすれた。違う音が出た。リコーダーの音が外れたとき、たてぶえチェックは「なぜ外れたか」を言い当てます。</p>
+JA_INDEX = f"""  <p class="lead">ピーッと裏返った。かすれた。違う音が出た。リコーダーの音が外れたとき、たてぶえチェックは「なぜ外れたか」を言い当てます。</p>
+  <p><a class="store" href="{APP_STORE}">App Store でダウンロード</a></p>
   <section><h2>どの穴がすき間か、図で光らせる</h2>
   <p>出た音を聞き分けて、ふさぎ切れていない穴を図の上で示します。息が強すぎて裏返ったときは「そっと吹いて」、弱くてかすれたときは「まっすぐ吹いて」と返します。</p></section>
   <section><h2>学校で習う順に、1音ずつはなまる</h2>
@@ -19,7 +21,8 @@ JA_INDEX = """  <p class="lead">ピーッと裏返った。かすれた。違う
   <p>iPhone 専用（iOS 18 以上）。</p></section>
 """
 
-EN_INDEX = """  <p class="lead">When a recorder note squeaks, goes breathy or comes out wrong, Tatebue tells you why.</p>
+EN_INDEX = f"""  <p class="lead">When a recorder note squeaks, goes breathy or comes out wrong, Tatebue tells you why.</p>
+  <p><a class="store" href="{APP_STORE.replace('/jp/', '/us/')}">Download on the App Store</a></p>
   <section><h2>Finds the leaking hole</h2>
   <p>It listens to the note you played and lights up the hole that isn't fully covered. Blowing too hard? It says so.</p></section>
   <section><h2>One note at a time</h2>

@@ -5,6 +5,7 @@ import os
 from PIL import Image
 
 BASE = "https://tatebuecheck.process-craft-ai.com"
+APP_STORE = "https://apps.apple.com/jp/app/id6842748142"
 MAIL = "rintaro.sakino@process-craft-ai.com"
 ICON = os.path.expanduser("~/tatebue-check/art/icon-1024.png")
 UPDATED = {"ja": "2026年11月16日", "en": "November 16, 2026"}
@@ -35,7 +36,7 @@ header img{width:56px;height:56px;border-radius:13px}header a{color:inherit;text
 .tag{color:var(--sub);margin:0}nav{display:flex;flex-wrap:wrap;gap:14px;margin:12px 0 28px;font-size:.95rem}nav a,a{color:var(--enji)}
 section{background:var(--card);border-radius:18px;padding:20px 22px;margin:16px 0}h2{font-size:1.15rem;margin:.2em 0 .5em}
 h3{font-size:1rem;margin:1.2em 0 .3em}ul{padding-left:1.2em}footer{color:var(--sub);font-size:.85rem;margin-top:32px}
-.lead{font-size:1.1rem}.price{border-left:4px solid var(--pink);padding-left:12px}
+.lead{font-size:1.1rem}.store{display:inline-block;background:var(--enji);color:#fff;border-radius:12px;padding:10px 18px;text-decoration:none;font-weight:600}@media(prefers-color-scheme:dark){.store{color:#1B1620}}.price{border-left:4px solid var(--pink);padding-left:12px}
 """
 
 
@@ -86,6 +87,7 @@ def jsonld(lang, url):
          "url": url, "inLanguage": lang},
         {"@type": "MobileApplication", "name": t["name"], "operatingSystem": "iOS",
          "applicationCategory": "EducationalApplication", "description": t["desc"], "url": url,
+         "installUrl": APP_STORE, "sameAs": [APP_STORE],
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}},
     ]}
 
